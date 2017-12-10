@@ -1,6 +1,3 @@
-Welcome to the InsureIt-InsureTechathon wiki!
-
-
 
 InsureIt-InsureTechathon-ADCAT
 =======
